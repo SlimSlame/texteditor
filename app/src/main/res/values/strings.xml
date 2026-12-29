@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Texteditor</string>
+    <string name="action_open">Открыть</string>
+    <string name="action_save">Сохранить</string>
+    <string name="label_file_content">Содержимое файла</string>
+    <string name="hint_enter_text">Введите текст или откройте файл...</string>
+</resources>

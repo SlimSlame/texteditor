@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Text Editor</string>
+    <string name="action_open">Open</string>
+    <string name="action_save">Save</string>
+    <string name="label_file_content">File content</string>
+    <string name="hint_enter_text">Enter text or open a file...</string>
+</resources>
